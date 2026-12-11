@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Fontes locais (pasta src/fonts): funcionam sem internet */
+@font-face {
+    font-family: "Bricolage Grotesque";
+    src: url("fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Figtree";
+    src: url("fonts/figtree-latin-wght-normal.woff2") format("woff2");
+    font-weight: 300 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* font-sans = texto corrido (Figtree) | font-display = títulos e números (Bricolage Grotesque) */
+@theme {
+    --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Bricolage Grotesque", "Figtree", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Ajustes pequenos que complementam o Tailwind */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Evita que o título da seção fique escondido ao navegar pelos links internos */
+section[id] {
+    scroll-margin-top: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "projeto-monitor-viagens",
+  "version": "1.0.0",
+  "description": "Monitor de gastos de viagem em TypeScript, Tailwind CSS e Docker",
+  "main": "index.js",
+  "scripts": {
+    "build:ts": "tsc -p tsconfig.json",
+    "build:css": "tailwindcss -i ./src/input.css -o ./src/output.css --minify",
+    "build": "npm run build:ts && npm run build:css",
+    "watch:ts": "tsc -p tsconfig.json --watch",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/tests/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaovitorggalvao-alt/projeto-monitor-viagens.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/joaovitorggalvao-alt/projeto-monitor-viagens/issues"
+  },
+  "homepage": "https://github.com/joaovitorggalvao-alt/projeto-monitor-viagens#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "@types/node": "^22.0.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.0"
+  }
+}
